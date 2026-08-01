@@ -11,6 +11,8 @@ import { useAuth } from "@/providers/auth-provider";
 const navigation = [
   { href: "/", label: "Dashboard" },
   { href: "/tasks", label: "Tasks" },
+  { href: "/habits", label: "Habits" },
+  { href: "/metrics", label: "Metrics" },
   { href: "/contacts", label: "Contacts" },
   { href: "/opportunities", label: "Opportunities" },
   { href: "/conversations", label: "Conversations" },
