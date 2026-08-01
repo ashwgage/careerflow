@@ -1,3 +1,5 @@
+"use client";
+
 export default function DashboardPage() {
   return (
     <section>
@@ -10,8 +12,8 @@ export default function DashboardPage() {
       </h1>
 
       <p className="mt-4 max-w-2xl text-slate-600">
-        Manage tasks, professional contacts, job opportunities, conversations,
-        and follow-up actions from one place.
+        Manage tasks, professional contacts, job opportunities,
+        conversations, and follow-up actions from one place.
       </p>
     </section>
   );
